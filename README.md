@@ -53,11 +53,18 @@ esta abierto, la interfaz cambia el titulo de su ventana a **Athernos Tools**.
 - Los nombres internos del motor (`current\LuaTools.exe`, `Update.exe`) se
   conservan porque el bootstrap de Velopack los busca por ese nombre exacto.
 
+## Contribuidores
+
+- **ExplSoftworks** (@ExplSoftworks) — creador y mantenedor.
+- **DeepSeek** (@deepseek) — colaboracion en desarrollo y revision.
+
+Ver `CONTRIBUTORS.md`.
+
 ## Release en GitHub
 
 ```bash
-git tag v1.0.1
-git push origin v1.0.1
+git tag v1.0.2
+git push origin v1.0.2
 ```
 
 El workflow `release.yml` empaqueta `AthernosTools-portable-win-x64.zip` y lo

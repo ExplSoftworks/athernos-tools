@@ -24,7 +24,7 @@ jobs:
           if [ -f "$STAGE/AthernosTools/LuaTools.exe" ]; then
             mv "$STAGE/AthernosTools/LuaTools.exe" "$STAGE/AthernosTools/AthernosTools.exe"
           fi
-          cp install.ps1 Launch-AthernosTools.ps1 AthernosTools-GUI.ps1 AthernosTools.cmd README.md LICENSE THIRD_PARTY_NOTICES.md "$STAGE/"
+          cp install.ps1 Launch-AthernosTools.ps1 AthernosTools-GUI.ps1 AthernosTools.cmd README.md LICENSE THIRD_PARTY_NOTICES.md CONTRIBUTORS.md "$STAGE/"
           cd stage
           zip -qr "../AthernosTools-portable-win-x64.zip" AthernosTools-portable-win-x64
 
