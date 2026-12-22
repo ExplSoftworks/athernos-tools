@@ -1,0 +1,19 @@
+# LuaTools extraÃ­do localmente (se recrea con install.ps1)
+/AthernosTools/
+
+# Backups y archivos locales de Steam
+/backup-steam-root/
+*.orig
+*.bak
+*.log
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Python / editores
+__pycache__/
+*.pyc
+.vscode/
+.idea/
